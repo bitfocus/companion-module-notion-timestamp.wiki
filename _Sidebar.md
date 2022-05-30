@@ -1,3 +1,3 @@
 Getting Started
 
-* [Home](home.md)
+* [Home](Home.md)
